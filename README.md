@@ -1,4 +1,4 @@
-# Paint by Numbers ULTRA
+# Paint by Numbers
 
 > **Image to Paint-by-Numbers Conversion**  
 > Production-ready application. Built for professionals and commercial use.
@@ -57,7 +57,7 @@ Paint by Numbers converts photographs into paint-by-numbers artworks. The applic
 ## Project Structure
 
 ```
-paint-by-numbers-ultra/
+paint-by-numbers/
 ├── engine/                     # Image processing algorithms
 │   ├── colorScience.js         # Color conversion and comparison
 │   ├── clustering.js           # Color clustering
